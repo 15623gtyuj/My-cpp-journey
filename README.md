@@ -19,3 +19,4 @@ Hello! This is my C++ learning repository.
 
 ## My Goal
 Keep learning C++, practice programming, and build interesting projects.
+Learing git pull
